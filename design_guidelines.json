@@ -1,0 +1,164 @@
+{
+  "brand": {
+    "name": "Trupoint",
+    "tagline": "Find your place in the world.",
+    "logo": {
+      "type": "wordmark",
+      "text": "trupoint",
+      "font": "Sora",
+      "weight": 600,
+      "casing": "lowercase",
+      "letterSpacing": "-0.03em"
+    },
+    "emotionalTone": "Sophisticated, serene, editorial, bespoke, quiet luxury",
+    "artDirection": "Awwwards-level premium editorial travel magazine aesthetic. High visual hierarchy, generous whitespace, asymmetric grids, crisp typography, subtle micro-interactions, dark section contrast, and full photography-led emotion."
+  },
+  "colorSystem": {
+    "proportions": {
+      "primaryBackground": "55% (#F2EDE7 warm off-white)",
+      "secondarySurface": "25% (#FFFFFF pure white)",
+      "primaryAccent": "5% (#183D35 deep forest green)",
+      "textAndDarkSurfaces": "15% (#0D1A18 almost-black green)",
+      "supportingNeutral": "Borders/Dividers (#DCD5CB warm gray-beige)"
+    },
+    "tokens": {
+      "bgPrimary": "#F2EDE7",
+      "bgSecondary": "#FFFFFF",
+      "bgDark": "#0D1A18",
+      "textPrimary": "#0D1A18",
+      "textLight": "#F2EDE7",
+      "textMuted": "#686259",
+      "accentPrimary": "#183D35",
+      "accentHover": "#112C26",
+      "borderColor": "#DCD5CB",
+      "borderDark": "#1E332F"
+    },
+    "strictRules": [
+      "No additional accent colors allowed. Photography provides all color variation.",
+      "No bright saturated neon colors or generic SaaS blues.",
+      "Gradients are strictly prohibited except subtle image scrims for text legibility (from black/60 to transparent)."
+    ]
+  },
+  "typography": {
+    "headingsFont": "Sora, sans-serif (weights: 500, 600, 700)",
+    "bodyFont": "Poppins, sans-serif (weights: 400, 500)",
+    "hierarchy": {
+      "h1Hero": "text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight leading-[1.08] font-sora",
+      "h2Section": "text-3xl sm:text-4xl lg:text-5xl font-medium tracking-tight leading-[1.15] font-sora",
+      "h3Subsection": "text-xl sm:text-2xl font-medium tracking-tight font-sora",
+      "h4Card": "text-lg sm:text-xl font-medium font-sora",
+      "eyebrow": "text-xs font-semibold uppercase tracking-[0.25em] text-[#183D35]",
+      "bodyLarge": "text-lg sm:text-xl font-normal leading-relaxed text-[#0D1A18]/80 font-poppins",
+      "bodyStandard": "text-base font-normal leading-relaxed text-[#686259] font-poppins",
+      "bodySmall": "text-sm font-normal leading-normal text-[#686259] font-poppins"
+    }
+  },
+  "spacingAndContainer": {
+    "containerMaxWidth": "max-w-[1440px] mx-auto px-6 sm:px-10 lg:px-16",
+    "sectionSpacing": "py-24 sm:py-32 lg:py-40",
+    "cardPadding": "p-6 sm:p-8 lg:p-10",
+    "gridGap": "gap-8 lg:gap-12"
+  },
+  "featuredDestinations": [
+    {
+      "id": "amalfi-coast",
+      "name": "Amalfi Coast",
+      "country": "Italy",
+      "tagline": "Sun-drenched cliffs & timeless Mediterranean villas",
+      "image": "https://images.unsplash.com/photo-1782053492020-79777ed4411c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODl8MHwxfHNlYXJjaHwxfHxBbWFsZmklMjBDb2FzdCUyMEl0YWx5JTIwTWVkaXRlcnJhbmVhbiUyMGNvYXN0YWwlMjB0cmF2ZWwlMjBjbGlmZnNpZGUlMjB2aWxsYWdlfGVufDB8fHx8MTc5MjMzMTAwN3ww&ixlib=rb-4.1.0&q=85",
+      "priceFrom": "$4,800",
+      "category": "Coastal Escape",
+      "gridSpan": "col-span-1 md:col-span-8 row-span-2 (Hero feature card)"
+    },
+    {
+      "id": "santorini",
+      "name": "Santorini",
+      "country": "Greece",
+      "tagline": "Cycladic architecture & volcanic sunset vistas",
+      "image": "https://images.unsplash.com/photo-1786609598012-e67c43321e72?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjY2NzZ8MHwxfHNlYXJjaHw0fHxTYW50b3JpbmklMjBHcmVlY2UlMjB3aGl0ZSUyMGFyY2hpdGVjdHVyZSUyMGJsdWUlMjBkb21lJTIwc2VhJTIwdmlld3xlbnwwfHx8fDE3OTIzMzEwMDd8MA&ixlib=rb-4.1.0&q=85",
+      "priceFrom": "$3,900",
+      "category": "Luxury Retreats",
+      "gridSpan": "col-span-1 md:col-span-4 row-span-1"
+    },
+    {
+      "id": "swiss-alps",
+      "name": "Swiss Alps",
+      "country": "Switzerland",
+      "tagline": "Alpine sanctuaries & private glacier expeditions",
+      "image": "https://images.unsplash.com/photo-1781458366690-2e95ce1bd818?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHw0fHxTd2lzcyUyMEFscHMlMjBtb3VudGFpbnMlMjBzbm93JTIwbGFuZHNjYXBlJTIwbHV4dXJ5JTIwY2FiaW4lMjB2aWV3fGVufDB8fHx8MTc5MjMzMTAwN3ww&ixlib=rb-4.1.0&q=85",
+      "priceFrom": "$5,600",
+      "category": "Active Exploration",
+      "gridSpan": "col-span-1 md:col-span-4 row-span-1"
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "country": "Indonesia",
+      "tagline": "Spiritual sanctuaries & lush jungle hideaways",
+      "image": "https://images.unsplash.com/photo-1555400038-63f5ba517a47?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDN8MHwxfHNlYXJjaHwxfHxCYWxpJTIwSW5kb25lc2lhJTIwbHVzaCUyMGdyZWVuJTIwcmljZSUyMHRlcnJhY2UlMjB0cm9waWNhbCUyMGx1eHVyeSUyMHZpbGxhJTIwcG9vbHxlbnwwfHx8fDE3OTIzMzEwMTJ8MA&ixlib=rb-4.1.0&q=85",
+      "priceFrom": "$3,400",
+      "category": "Luxury Retreats",
+      "gridSpan": "col-span-1 md:col-span-4 row-span-1"
+    },
+    {
+      "id": "cappadocia",
+      "name": "Cappadocia",
+      "country": "Turkey",
+      "tagline": "Dawn balloon rides over ancient fairy chimneys",
+      "image": "https://images.pexels.com/photos/9896355/pexels-photo-9896355.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "priceFrom": "$4,200",
+      "category": "Cultural Journeys",
+      "gridSpan": "col-span-1 md:col-span-4 row-span-1"
+    },
+    {
+      "id": "madeira",
+      "name": "Madeira",
+      "country": "Portugal",
+      "tagline": "Wild Atlantic archipelago & subtropical botanical trails",
+      "image": "https://images.unsplash.com/photo-1757440156760-8880058ce691?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwyfHxNYWRlaXJhJTIwaXNsYW5kJTIwUG9ydHVnYWwlMjBkcmFtYXRpYyUyMGNsaWZmcyUyMG9jZWFuJTIwdmlld3xlbnwwfHx8fDE3OTIzMzEwMTJ8MA&ixlib=rb-4.1.0&q=85",
+      "priceFrom": "$3,700",
+      "category": "Coastal Escape",
+      "gridSpan": "col-span-1 md:col-span-4 row-span-1"
+    }
+  ],
+  "motionAndInteractions": {
+    "lenisScrolling": "Smooth momentum scrolling configured at root",
+    "heroKineticReveal": "Masked line-by-line reveal of headline using Framer Motion (initial y: '100%', animate y: 0, duration: 1.1s, ease: [0.16, 1, 0.3, 1])",
+    "parallaxEffect": "Framer Motion useScroll transform for subtle hero background scaling (1.0 to 1.1) and scroll translateY shift",
+    "editorialMarquee": "Slow continuous horizontal text drift featuring brand values: 'BESPOKE JOURNEYS — UNTOUCHED SANCTUARIES — TAILORED LUXURY — MEMORABLE MOMENTS'",
+    "cardHoverEffect": "Image zoom transform scale-105 duration-700 ease-out with smooth text translation and custom line indicator draw",
+    "reducedMotion": "All Framer Motion variants respect prefers-reduced-motion media query"
+  },
+  "requiredPages": [
+    "Homepage (/) - Complete showcase, search, destinations grid, packages, brand story, experiences, why choose, testimonials, journal preview, newsletter",
+    "Destinations Overview (/destinations) - Filterable destination grid by continent & trip style with search bar and high impact headers",
+    "Destination Detail (/destinations/:id) - Immersive hero, key highlights, curated daily itinerary preview, recommended stay options, booking CTA panel",
+    "Packages Overview (/packages) - Comprehensive trip packages catalog with search, price sorting, filter by length and style",
+    "Package Detail (/packages/:id) - Full itinerary breakdown, included amenities, pricing calculator, inquiry modal, photo gallery",
+    "About Us (/about) - Trupoint story, philosophy, founders note, global presence numbers, editorial team gallery",
+    "Contact (/contact) - Travel specialist consultation booking form, office locations, FAQ accordion",
+    "Journal / Blog (/journal & /journal/:id) - Travel stories, destination guides, insider tips",
+    "Privacy Policy (/privacy) - Clean readable legal notice formatting",
+    "Terms & Conditions (/terms) - Structured terms of service"
+  ],
+  "testingAttributes": {
+    "requirement": "All interactive buttons, links, inputs, cards, and modals MUST include distinct data-testid attributes",
+    "examples": [
+      "data-testid=\"nav-link-destinations\"",
+      "data-testid=\"hero-cta-explore\"",
+      "data-testid=\"search-destination-input\"",
+      "data-testid=\"search-submit-button\"",
+      "data-testid=\"destination-card-amalfi-coast\"",
+      "data-testid=\"newsletter-email-input\"",
+      "data-testid=\"newsletter-submit-button\""
+    ]
+  },
+  "instructions_to_main_agent": [
+    "Follow all verbatim constraints for color system: background #F2EDE7, secondary #FFFFFF, accent #183D35, dark #0D1A18, border #DCD5CB.",
+    "Implement Google Fonts import for Sora (500, 600, 700) and Poppins (400, 500) in index.html / index.css.",
+    "Ensure header transitions smoothly from transparent over hero to solid #F2EDE7 with bottom border #DCD5CB on scroll.",
+    "Use Framer Motion for section scroll-reveals with staggered delays.",
+    "Ensure responsive layout for mobile, tablet, and desktop with maximum container width of 1440px.",
+    "Include data-testid on every clickable or input component for testing."
+  ]
+}
