@@ -1,4 +1,4 @@
-name: Deploy trupoint to GitHub Pages
+name: Deploy Trupoint to GitHub Pages
 
 on:
   push:
@@ -45,6 +45,10 @@ jobs:
       - name: Configure GitHub Pages SPA routing
         run: |
           cp frontend/build/index.html frontend/build/404.html
+
+          echo "Checking SPA routing files:"
+          ls -lah frontend/build/index.html
+          ls -lah frontend/build/404.html
 
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3
