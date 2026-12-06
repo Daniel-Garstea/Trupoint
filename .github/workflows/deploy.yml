@@ -42,6 +42,10 @@ jobs:
           ENABLE_HEALTH_CHECK: "false"
         run: npm run build
 
+      - name: Configure GitHub Pages SPA routing
+        run: |
+          cp frontend/build/index.html frontend/build/404.html
+
       - name: Upload build artifact
         uses: actions/upload-pages-artifact@v3
         with:
